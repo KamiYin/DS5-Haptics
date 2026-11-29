@@ -23,7 +23,7 @@ Free for personal, noncommercial use. You need a Windows x64 PC and a DualSense 
 - **Too strong or too subtle?** Adjust **Haptic intensity**, initially 65%. If only engine rumble or bass feels too strong, adjust **Sensitivity**, which controls the low-frequency response and starts at 1.00×.
 - **Feeling too much dialogue?** **Speech suppression** is on by default to reduce haptics from speech.
 - **Playing an older game?** Use Steam Input for button mapping and DS5 Haptics for feedback from the game’s sound. Keep listening through your usual speakers or headphones.
-- **Want to try adaptive triggers?** They are off by default. Start the app, enable trigger feedback, and choose the left, right, or both triggers. Release the selected trigger before pressing and holding it. The effect stops when you let go. This feature requires a standard USB DualSense that the app can identify individually.
+- **Want to try trigger vibration?** It is off by default. Start the app, enable trigger vibration, and choose left, right, or both. Release the selected trigger, then press and hold it to feel a steady pulse. The vibration stops when you let go. Use a direct USB connection or a DS5Dongle set to standard DualSense mode.
 
 ## License
 
