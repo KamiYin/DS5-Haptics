@@ -8,14 +8,14 @@
 
 **[下载 v7.0.2 · Windows x64](downloads/DS5-Haptics-v7.0.2-Windows-x64.zip?raw=1)** · [SHA-256 校验值](downloads/SHA256SUMS.txt)
 
-个人非商业使用免费。需要 Windows x64、DualSense 手柄和一条支持数据传输的 USB 线。
+个人非商业使用免费。需要 Windows x64 和 DualSense 手柄。可用 USB 数据线直连，也可用刷有 [DS5Dongle](https://github.com/awalol/DS5Dongle) 固件的树莓派 Pico 2 W 无线连接手柄。
 
 ![银白色 DualSense 手柄与左右声波](images/controller-pulse.png)
 
 ## 第一次使用
 
-1. **连接手柄。** 用 USB 数据线将 DualSense 接到电脑。解压下载的 ZIP，双击 `DS5 Haptics.exe`。如果旧版还在运行，先从系统托盘退出旧版。
-2. **选择两个设备。** 「音频源」选平时听游戏的耳机或音箱，「手柄输出」选 USB 手柄的四声道音频设备。Windows 需支持 48 kHz 共享模式的双声道音源和四声道手柄输出。
+1. **连接手柄。** USB 直连时，用数据线将 DualSense 接到电脑；使用 DS5Dongle 时，将 Pico 2 W 用 USB 接到电脑，再让 DualSense 与 Pico 2 W 蓝牙配对。解压下载的 ZIP，双击 `DS5 Haptics.exe`。如果旧版还在运行，先从系统托盘退出旧版。
+2. **选择两个设备。** 「音频源」选平时听游戏的耳机或音箱，「手柄输出」选 DualSense 或 DS5Dongle 对应的四声道音频设备。Windows 需支持 48 kHz 共享模式的双声道音源和四声道手柄输出。
 3. **先试听，再启动。** 点击「测试脉冲」，在耳机或音箱听测试音，同时感受手柄的响应。确认后点击「启动」，再打开游戏或播放影片。
 
 ![DS5 Haptics 中文界面，显示待机状态、音源、手柄输出及触觉调节项](images/ui-zh.png)
