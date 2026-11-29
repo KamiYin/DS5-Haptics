@@ -6,14 +6,14 @@ Feel game audio in the left and right grips of your DualSense. Keep your headpho
 
 **[Download v7.0.2 for Windows x64](downloads/DS5-Haptics-v7.0.2-Windows-x64.zip?raw=1)** · [SHA-256 checksums](downloads/SHA256SUMS.txt)
 
-Free for personal, noncommercial use. You need a Windows x64 PC, a DualSense controller, and a USB data cable.
+Free for personal, noncommercial use. You need a Windows x64 PC and a DualSense controller. Connect the controller directly with a USB data cable, or connect it wirelessly through a Raspberry Pi Pico 2 W running [DS5Dongle](https://github.com/awalol/DS5Dongle).
 
 ![Silver DualSense illustration with sound waves on the left and right](images/controller-pulse.png)
 
 ## Get started
 
-1. **Connect the controller.** Plug your DualSense into your PC with a USB data cable. Extract the downloaded ZIP and open `DS5 Haptics.exe`. If an older version is running, exit it from the system tray first.
-2. **Choose two devices.** Under **Audio source**, select the headphones or speakers you normally use. Under **Controller output**, select the USB controller’s four-channel audio device. Windows must support 48 kHz shared-mode stereo capture and four-channel controller output.
+1. **Connect the controller.** Use a USB data cable to connect the DualSense directly to your PC. For DS5Dongle, plug the Pico 2 W into your PC via USB and pair the DualSense with the Pico 2 W over Bluetooth. Extract the downloaded ZIP and open `DS5 Haptics.exe`. If an older version is running, exit it from the system tray first.
+2. **Choose two devices.** Under **Audio source**, select the headphones or speakers you normally use. Under **Controller output**, select the four-channel audio device for your DualSense or DS5Dongle. Windows must support 48 kHz shared-mode stereo capture and four-channel controller output.
 3. **Test, then start.** Select **Test pulse**. You should hear the test sound on your usual listening device and feel the controller respond. Select **Start**, then launch your game or play a film.
 
 ![DS5 Haptics in English showing standby, the audio devices, and haptic controls](images/ui-en.png)
